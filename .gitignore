@@ -22,3 +22,39 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# build folders
+bin/
+target/
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/ 
+
+out
+node_modules
+.vscode-test/
+*.vsix
+yarn.lock
+*.log
+.gradle/
+.DS_Store
+.test
+dist
+server
+
+# prevents updating maven indexer files
+resources/IndexData/index/*.cfe
+resources/IndexData/index/*.cfs
+resources/IndexData/index/*.si
+resources/IndexData/index/segments*
+
+.vs/*
+
+*.jar
+*.tgz
+AGENTS.md
+
+test-results/
+.env
